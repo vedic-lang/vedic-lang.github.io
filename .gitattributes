@@ -1,0 +1,16 @@
+# Store binary assets directly, never through Git LFS. GitHub Pages, raw URLs
+# and actions/checkout serve LFS pointer files as-is. These rules override any
+# global LFS rules a contributor's machine may have.
+*.png   binary -filter
+*.jpg   binary -filter
+*.jpeg  binary -filter
+*.gif   binary -filter
+*.webp  binary -filter
+*.ico   binary -filter
+*.bmp   binary -filter
+*.ttf   binary -filter
+*.otf   binary -filter
+*.eot   binary -filter
+*.woff  binary -filter
+*.woff2 binary -filter
+*.wasm  binary -filter
